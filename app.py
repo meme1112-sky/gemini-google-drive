@@ -9,6 +9,8 @@ from rag_processor import RAGProcessor
 from config import DRIVE_FOLDER_ID
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Global instances

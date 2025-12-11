@@ -1,5 +1,4 @@
 # Environment and credentials
-.env
 credentials.json
 token.json
 
@@ -29,7 +28,6 @@ wheels/
 *.egg
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -39,3 +37,5 @@ wheels/
 .DS_Store
 Thumbs.db
 
+config.bat
+node_modules
